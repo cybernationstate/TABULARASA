@@ -1,5 +1,0 @@
-# Illustrative, not a trained checkpoint
-parameter_target: 125000000
-initialization: minimal_pretraining
-control: random_initialization
-seed: 42
