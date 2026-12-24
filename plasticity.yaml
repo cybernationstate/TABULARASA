@@ -1,3 +1,0 @@
-background_regularization: 1.0
-historical_regularization: 1.0
-ridge: 0.02

@@ -1,5 +1,0 @@
-# Uncalibrated research defaults
-utilization_limit: 0.85
-interference_limit: 0.05
-width_growth_fraction: 0.20
-historical_retention_target: 0.99
