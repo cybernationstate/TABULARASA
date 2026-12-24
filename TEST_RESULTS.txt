@@ -1,0 +1,8 @@
+test_growth (test_primitives.Tests.test_growth) ... ok
+test_solver (test_primitives.Tests.test_solver) ... ok
+test_widen (test_primitives.Tests.test_widen) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.056s
+
+OK
