@@ -1,7 +1,0 @@
-__pycache__/
-*.pyc
-.venv/
-*.safetensors
-*.gguf
-.env
-checkpoints/
