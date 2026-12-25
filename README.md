@@ -3,6 +3,8 @@
 
 > A neural substrate designed to acquire knowledge from other models, expand its own parameter capacity, and preserve its identity across successive generations.
 
+> ![TABULA RASA: THE ULTIMATE VISION](https://github.com/cybernationstate/TABULARASA/blob/main/TRMedia/1.png)
+
 ![Status](https://img.shields.io/badge/status-research%20prototype-orange) ![License](https://img.shields.io/badge/license-MIT-blue) ![Framework](https://img.shields.io/badge/framework-PyTorch-red)
 
 ## The vision
@@ -10,11 +12,12 @@
 What if an artificial intelligence did not have to remain confined to the architecture with which it was born? Instead of repeatedly training larger models from scratch, imagine a persistent neural system that begins with a minimal foundation, inherits knowledge from existing models, and grows new computational capacity as its knowledge accumulates.
 
 TABULA RASA proposes such a system: an **Adaptive Neural Imprint Architecture (ANIA)**, inspired by [Plato’s Imprint](https://github.com/divergentlabsxyz/platos-imprint), that combines cross-model knowledge transfer, artificial neurogenesis, controlled plasticity and versioned weight lineage. Its ambition is to make model growth a continuous process rather than a succession of disconnected training runs.
+![TABULA RASA: HYBRID TRANSFORMER–JEPA ARCHITECTURE](https://github.com/cybernationstate/TABULARASA/blob/main/TRMedia/3.png)
 
 This is an independent research prototype, not a trained foundation model, a demonstrated AGI system, or a reproduction of the upstream experiments.
-
+![TABULA RASA: ADAPTIVE NEURAL IMPRINT ARCHITECTURE "ANIA"](https://github.com/cybernationstate/TABULARASA/blob/main/TRMedia/2.png)
 ## 1. A functional blank slate
-
+![TABULA RASA: NEUROPROGENESIS](https://github.com/cybernationstate/TABULARASA/blob/main/TRMedia/5.png)
 A literal blank slate would contain randomly initialized weights and no learned semantic structure. However, aligning such a network with a pretrained donor is not known to yield meaningful knowledge transfer. ANIA therefore distinguishes two experimental starting points:
 
 - **Absolute tabula rasa:** randomly initialized recipient, used as a scientific control.
@@ -23,6 +26,18 @@ A literal blank slate would contain randomly initialized weights and no learned 
 The Genesis Core supplies the initial tokenizer, embeddings, attention, residual pathways, feed-forward layers and output head. Minimal pretraining is not proof of factual ignorance; baseline knowledge must be measured before each imprint.
 
 ## 2. System architecture
+![TABULA RASA: ANIA FRAMEWORK](https://github.com/cybernationstate/TABULARASA/blob/main/TRMedia/4.png)
+
+| Subsystem | Responsibility |
+|---|---|
+| Genesis Core | Persistent neural substrate and foundational representations |
+| Imprint Engine | Align donor and recipient representations and calculate weight updates |
+| Neurogenesis Engine | Expand width, depth or modular capacity |
+| Plasticity Controller | Limit interference and regulate growth |
+| Consolidation Engine | Integrate candidate updates into persistent weights |
+| Knowledge Genome | Record checkpoint ancestry, provenance, deltas and validation |
+| Cognitive Evaluator | Measure acquisition, retention, generalization and resource use |
+| Inference Engine | Execute the accepted recipient independently of donors |
 
 ```mermaid
 flowchart TD
@@ -41,16 +56,7 @@ flowchart TD
     K --> F[Independent inference: donor disconnected]
 ```
 
-| Subsystem | Responsibility |
-|---|---|
-| Genesis Core | Persistent neural substrate and foundational representations |
-| Imprint Engine | Align donor and recipient representations and calculate weight updates |
-| Neurogenesis Engine | Expand width, depth or modular capacity |
-| Plasticity Controller | Limit interference and regulate growth |
-| Consolidation Engine | Integrate candidate updates into persistent weights |
-| Knowledge Genome | Record checkpoint ancestry, provenance, deltas and validation |
-| Cognitive Evaluator | Measure acquisition, retention, generalization and resource use |
-| Inference Engine | Execute the accepted recipient independently of donors |
+
 
 ## 3. Knowledge inheritance: Plato’s Imprint
 
@@ -71,7 +77,7 @@ The upstream paper reports permanent consolidation of 100 facts for Mistral-7B �
 Its scale study reports online activation-swap accuracy rising from 49.2% at 0.5B recipient parameters to 86% at 32B. This is evidence about alignment and recipient scale under that experimental setup, **not evidence of permanent consolidation at those scales or of an individual model growing its architecture**. ANIA aims to test that missing connection.
 
 ## 4. Artificial neurogenesis: growing model weights
-
+![TABULA RASA: INDEPENDENT GROWTH MECHANISMS](https://github.com/cybernationstate/TABULARASA/blob/main/TRMedia/6.png)
 The central hypothesis is that additional capacity can be allocated when measured interference or acquisition failure makes further imprinting into existing weights undesirable.
 
 ### Width expansion — first implementation priority
