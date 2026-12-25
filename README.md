@@ -3,12 +3,11 @@
 
 > A neural substrate designed to acquire knowledge from other models, expand its own parameter capacity, and preserve its identity across successive generations.
 
-> ![TABULA RASA: THE ULTIMATE VISION](https://github.com/cybernationstate/TABULARASA/blob/main/TRMedia/1.png)
 
 ![Status](https://img.shields.io/badge/status-research%20prototype-orange) ![License](https://img.shields.io/badge/license-MIT-blue) ![Framework](https://img.shields.io/badge/framework-PyTorch-red)
 
 ## The vision
-
+![TABULA RASA: THE ULTIMATE VISION](https://github.com/cybernationstate/TABULARASA/blob/main/TRMedia/1.png)
 What if an artificial intelligence did not have to remain confined to the architecture with which it was born? Instead of repeatedly training larger models from scratch, imagine a persistent neural system that begins with a minimal foundation, inherits knowledge from existing models, and grows new computational capacity as its knowledge accumulates.
 
 TABULA RASA proposes such a system: an **Adaptive Neural Imprint Architecture (ANIA)**, inspired by [Plato’s Imprint](https://github.com/divergentlabsxyz/platos-imprint), that combines cross-model knowledge transfer, artificial neurogenesis, controlled plasticity and versioned weight lineage. Its ambition is to make model growth a continuous process rather than a succession of disconnected training runs.
