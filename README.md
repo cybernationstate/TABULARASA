@@ -1,6 +1,6 @@
 # TABULA RASA
 ### Adaptive Neural Imprint Architecture (ANIA)
-
+![TABULA RASA: ADAPTIVE NEURAL IMPRINT ARCHITECTURE "ANIA"](https://github.com/cybernationstate/TABULARASA/blob/main/TRMedia/2.png)
 > A neural substrate designed to acquire knowledge from other models, expand its own parameter capacity, and preserve its identity across successive generations.
 
 
@@ -14,7 +14,7 @@ TABULA RASA proposes such a system: an **Adaptive Neural Imprint Architecture (A
 ![TABULA RASA: HYBRID TRANSFORMER–JEPA ARCHITECTURE](https://github.com/cybernationstate/TABULARASA/blob/main/TRMedia/3.png)
 
 This is an independent research prototype, not a trained foundation model, a demonstrated AGI system, or a reproduction of the upstream experiments.
-![TABULA RASA: ADAPTIVE NEURAL IMPRINT ARCHITECTURE "ANIA"](https://github.com/cybernationstate/TABULARASA/blob/main/TRMedia/2.png)
+
 ## 1. A functional blank slate
 ![TABULA RASA: NEUROPROGENESIS](https://github.com/cybernationstate/TABULARASA/blob/main/TRMedia/5.png)
 A literal blank slate would contain randomly initialized weights and no learned semantic structure. However, aligning such a network with a pretrained donor is not known to yield meaningful knowledge transfer. ANIA therefore distinguishes two experimental starting points:
